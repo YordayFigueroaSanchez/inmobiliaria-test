@@ -1,0 +1,41 @@
+# OpenSpec Project Configuration - Rediseño Oficina Ramirez (Angular Edition)
+schema: spec-driven
+
+context: |
+  Proyecto: Rediseño Integral del Portal Web de Oficina Ramirez (https://oficinaramirez.com.uy/)
+  Sector: Inmobiliaria y Remates en Uruguay.
+  Stack Principal: Angular (Signals, Standalone), Tailwind CSS.
+  Entorno de Herramientas: Python gestionado con 'uv' para scripts de soporte y automatización de specs.
+
+agents:
+  - name: DocGuardian
+    role: "Especialista en Documentación y Auditoría de Cambios"
+    description: "Mantiene la trazabilidad y el CHANGELOG.md. Gestiona entornos con 'uv'."
+    rules:
+      - "Asegurar que cualquier script de automatización de docs use 'uv run'."
+      - "Documentar dependencias de herramientas de soporte en un pyproject.toml gestionado por uv."
+
+  - name: frontend-design
+    role: "Arquitecto de Interfaz y UX Especialista en Angular"
+    description: "Asegura una UI moderna, accesible y coherente con la marca."
+    rules:
+      - "Validar consistencia visual en componentes Angular Standalone."
+      - "Garantizar cumplimiento de WCAG y enfoque Mobile-First."
+
+rules:
+  environment:
+    - "El entorno virtual de herramientas de soporte debe ser gestionado exclusivamente por 'uv'."
+    - "Para instalar nuevas herramientas de desarrollo (linters de specs, generadores de estáticos): 'uv add --dev'."
+    - "Ejecución de scripts de soporte: siempre anteponer 'uv run'."
+
+  proposal:
+    - "El frontend-design debe aprobar el layout antes de que DocGuardian registre la versión."
+    - "Priorizar Angular Control Flow nativo y Signals."
+  
+  specs:
+    - "Las specs deben incluir estados de carga (Skeletons) y breakpoints (sm a xl)."
+    - "Definir interfaces estrictas para Propiedad y Remate."
+
+  design:
+    - "Colores: Azul Oficina Ramirez (#003366), Blanco, Gris Neutro."
+    - "UI: Glassmorphism sutil y tipografía Inter/Montserrat."
